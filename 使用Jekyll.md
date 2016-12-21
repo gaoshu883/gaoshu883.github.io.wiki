@@ -33,3 +33,13 @@ Jekyll是运行在Ruby平台上的程序，所以：
 
 1. `bundle install`
 1. `bundle exec jekyll serve`
+
+### 参考资料
+* [如何在windows平台上安装jekyll](http://www.madhur.co.in/blog/2011/09/01/runningjekyllwindows.html)
+* [完整RrubyGem镜像](http://gems.ruby-china.org/)
+* [【总结】Jekyll搭建博客](http://blog.csdn.net/chziroy/article/details/38837715)
+* [win7下安装jekyll——在github上创建自己的博客](http://www.cnblogs.com/hutaoer/archive/2013/02/06/3078873.html)
+* [安装Jekyll Gem一直报Unable to download data from https://rubygems.org/的解决方案](http://sunxboy.iteye.com/blog/2171688)
+* [Creating and Hosting a Personal Site on GitHub](http://jmcglone.com/guides/github-pages/)
+* [Build A Blog With Jekyll And GitHub Pages](https://www.smashingmagazine.com/2014/08/build-blog-jekyll-github-pages/)
+* [Jekyll 扩展的 Liquid 设计](https://havee.me/internet/2013-11/jekyll-liquid-designers.html)
