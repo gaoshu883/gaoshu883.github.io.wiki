@@ -6,7 +6,7 @@ Jekyll是运行在Ruby平台上的程序，所以：
 ### 搭建Jekyll工作环境
 提前说明：下述步骤基于window10系统
   1. 安装 Ruby & Ruby Development Kit (下载网址：[http://rubyinstaller.org/downloads/](http://rubyinstaller.org/downloads/) )
-  2. 切换到Devkit的安装目录下，然后执行 `ruby dk.rb init`，edit the generated config.yml file to include installed Rubies.(一般情况下，这个文件不需要修改，直接执行步骤3即可)
+  2. 切换到Devkit的安装目录下，然后执行 `ruby dk.rb init`
   3. `ruby dk.rb install`
   4. `gem sources --add http://gems.ruby-china.org/ --remove http://rubygems.org/`
   5. `gem install jekyll`
@@ -17,22 +17,61 @@ Jekyll是运行在Ruby平台上的程序，所以：
 * DevKit 是windows平台下编译和使用本地C/C++扩展包的工具。它就是用来模拟Linux平台下的make, gcc, sh来进行编译
 * DevKit 与gem的安装和更新有关，也就是说dk.rb的初始化和安装与gem有关
 * 修改gem下载源地址是为了避免出现SSL问题
+* `gem install jekyll bundler`是同时安装jekyll和bundler的指令
 * 安装bundler是为了运行jekyll，直接运行`jekyll`可能会报错，通过`bundle exec jekyll`正常执行
 * 到此，环境已经搭建完成
 
-### 创建网站目录和文件
-确保username.github.io仓库中的目录结构和配置文件符合[Jekyll官方文档](http://jekyllrb.com/docs/structure/)的定义和要求。
+### 利用Jekyll建站（快速上手版）
+* 切换至username.github.io目录下
+* `jekyll new .`
+* 打开Gemfile配置文件，添加`gem 'wdm', '>= 0.1.0'`代码（如果电脑系统是windows的话，否则跳过这一步）
+* 在Gemfile中删除`gem "jekyll"`,增加`gem "github-pages"`（使用github pages服务）
+* 执行`bundle install`指令
+* `bundle exec jekyll serve`
+* 浏览博客网站：http://localhost:4000
 
-### 运行Jekyll建站
+### 利用Jekyll建站（基础详解版）
+当`jekyll new .`时，Jekyll网站自动搭建，如下所示：
+```
+.(username.github.io)
+├── _drafts 博文草稿
+|   ├── begin-with-the-crazy-ideas.md
+|   └── on-simplicity-in-technology.md
+├── _includes 网页基本组件
+|   ├── footer.html
+|   └── header.html
+├── _layouts 网页模板
+|   ├── default.html
+|   └── post.html
+├── _posts 博文
+|   ├── 2007-10-29-why-every-programmer-should-play-nethack.md
+|   └── 2009-04-26-barcamp-boston-4-roundup.md
+├── _site `Jekyll build`生成的网站，在上传到github上时应忽略
+├── css 网站样式
+|   ├── main.css
+|   └── reset.css
+├── _config.yml 网站配置文件
+├── index.html 网站首页
+├── Gemfile 项目配置文件
+├── README.md 版本项目文档
+└── .gitignore 
+```
+除此之外 ，可自行按照网站目录树，手动创建所需文件。
+
+**说明**
+* _config.yml是Jekyll网站的配置文件（内含网站相关信息，例如域名、作者、邮编、分页等等），而Gemfile是项目的配置文件（内含项目开发所需依赖项和下载源等），是利用gem进行包管理时必须的配置文件；
+* _layouts、_includes内文档均为html类型，采用Liquid模板语言进行编写
+* 确保username.github.io仓库中的目录结构和配置文件符合[Jekyll官方文档](http://jekyllrb.com/docs/structure/)的定义和要求。
 
 当满足：
 * 网站目录符合文档规范
 * Gemfile配置文件完成
 
-开始使用Jekyll：
+运行Jekyll生成网站：
 
 1. `bundle install`
 1. `bundle exec jekyll serve`
+1. 浏览博客网站：http://localhost:4000
 
 ### 参考资料
 * [如何在windows平台上安装jekyll](http://www.madhur.co.in/blog/2011/09/01/runningjekyllwindows.html)
