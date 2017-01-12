@@ -59,9 +59,10 @@ Jekyll是运行在Ruby平台上的程序，所以：
 除此之外 ，可自行按照网站目录树，手动创建所需文件。
 
 **说明**
-* _config.yml是Jekyll网站的配置文件（内含网站相关信息，例如域名、作者、邮编、分页等等），而Gemfile是项目的配置文件（内含项目开发所需依赖项和下载源等），是利用gem进行包管理时必须的配置文件；
+* `jekyll new .`自动创建的文档和上述目录树并不完全一样
+* _config.yml是Jekyll网站的配置文件（内含网站相关信息，例如域名、作者、邮编、分页等等），而Gemfile是项目的配置文件（内含项目开发所需依赖项和下载源等），是利用gem进行包管理时必须的配置文件
 * _layouts、_includes内文档均为html类型，采用Liquid模板语言进行编写
-* 确保username.github.io仓库中的目录结构和配置文件符合[Jekyll官方文档](http://jekyllrb.com/docs/structure/)的定义和要求。
+* 确保username.github.io仓库中的目录结构和配置文件符合[Jekyll官方文档](http://jekyllrb.com/docs/structure/)的定义和要求
 
 当满足：
 * 网站目录符合文档规范
