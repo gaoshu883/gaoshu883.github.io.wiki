@@ -37,6 +37,7 @@ Jekyll是运行在Ruby平台上的程序，所以：
 * 打开Gemfile配置文件，添加`gem 'wdm', '>= 0.1.0'`代码（如果电脑系统是windows的话，否则跳过这一步）
 * 在Gemfile中删除`gem "jekyll"`,增加`gem "github-pages"`（使用github pages服务）
 * 执行`bundle install`指令
+  * 这个过程可能很慢，建议换源，使用[国内镜像](https://gems.ruby-china.com/)
 * `bundle exec jekyll serve`
 * 浏览博客网站：http://localhost:4000
 
