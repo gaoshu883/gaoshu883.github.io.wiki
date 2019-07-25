@@ -3,7 +3,17 @@ Jekyll是运行在Ruby平台上的程序，所以：
 * 然后安装Jekyll工具
 * 全部安装成功后，使用Jekyll工具
 
-### 搭建Jekyll工作环境
+### 搭建Jekyll工作环境（2019-07版）
+时隔两年，再次搭建Jekyll环境，发现之前的步骤已不再适用最近的ruby版本了，现在的步骤要简单很多。
+
+提前说明：下述步骤基于window10系统
+
+  1. 下载 Ruby & Ruby Development Kit (下载网址：[http://rubyinstaller.org/downloads/](http://rubyinstaller.org/downloads/) )，我选择的是`Ruby+Devkit 2.5.5-1 (x64)`
+  2. 按照安装指引一步步安装即可，最后的指引面板上有个提示，记得勾选允许`ridk install`，这步是必需的，如果想用gems安装依赖的话
+  3. 上述步骤结束后，打开命令行工具，执行 `gem install jekyll bundler` 
+  4. 运行`jekyll -v`检查是否安装成功
+
+### <del>搭建Jekyll工作环境</del>
 提前说明：下述步骤基于window10系统
   1. 安装 Ruby & Ruby Development Kit (下载网址：[http://rubyinstaller.org/downloads/](http://rubyinstaller.org/downloads/) )
   2. 切换到Devkit的安装目录下，然后执行 `ruby dk.rb init`
@@ -75,6 +85,7 @@ Jekyll是运行在Ruby平台上的程序，所以：
 1. 浏览博客网站：http://localhost:4000
 
 ### 参考资料
+* [installing-jekyll](https://jekyllrb.com/docs/installation/windows/) (2019-07)
 * [如何在windows平台上安装jekyll](http://www.madhur.co.in/blog/2011/09/01/runningjekyllwindows.html)
 * [完整RrubyGem镜像](http://gems.ruby-china.org/)
 * [【总结】Jekyll搭建博客](http://blog.csdn.net/chziroy/article/details/38837715)
